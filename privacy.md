@@ -31,6 +31,6 @@ Holiday Pay is not directed at children and does not knowingly collect any infor
 If this policy changes, the updated version will be posted on this page with a new effective date.
 
 ## Contact
-**[wackier_spiral.0r@icloud.com](mailto:wackier_spiral.0r@icloud.com)**
+**[hello@snowbase.dev](mailto:hello@snowbase.dev)**
 
 [Back to Support](./)

@@ -22,7 +22,7 @@ No. Everything stays on your iPhone. Deleting the app deletes your saved trips.
 
 ## Contact
 
-Questions, bugs or feature ideas: **[wackier_spiral.0r@icloud.com](mailto:wackier_spiral.0r@icloud.com)**
+Questions, bugs or feature ideas: **[hello@snowbase.dev](mailto:hello@snowbase.dev)**
 
 *Holiday Pay provides estimates only. Actual pay will vary based on hours flown, your contract and other factors.*
 
